@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f7fc">
+<title>JuryLab — ห้องประเมินโครงงานวิทยาศาสตร์</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#start"><img src="logo.svg" alt="">Jury<span>Lab</span></a>
+<nav><a href="#start" id="navStart"><i data-i="FileSearch"></i>ประเมินโครงงาน</a><a href="#report" id="navReport"><i data-i="ChartColumn"></i>รายงานผล</a><a href="#practice" id="navPractice"><i data-i="Mic"></i>ซ้อมตอบคำถาม</a></nav>
+<div class="tools"><button data-act="history" aria-label="ประวัติที่บันทึก" title="ประวัติที่บันทึก"><i data-i="History"></i><span>ประวัติ</span></button><b></b><button data-act="help" title="วิธีใช้งาน" aria-label="วิธีใช้งาน"><i data-i="CircleHelp"></i><span>วิธีใช้งาน</span></button></div>
+</div></header>
+<main class="wrap" id="main"></main>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="status" role="status" aria-live="polite"></div>
+<input id="picker" hidden type="file" multiple accept=".txt,.md,.pdf,.docx,.pptx,.csv">
+<input id="importer" hidden type="file" accept=".json">
+<div id="print"></div>
+<script src="icons.js"></script>
+<script src="questions.js"></script>
+<script src="scan.js"></script>
+<script src="office.js"></script>
+<script src="app.js"></script>
+<script src="coach.js"></script>
+<script src="jury-ai.js"></script>
+<script src="local-engine.js"></script>
+<script src="ai-ui.js"></script>
+</body></html>

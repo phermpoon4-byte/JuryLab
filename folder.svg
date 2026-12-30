@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 124" fill="none">
+<defs>
+<linearGradient id="back" x1=".1" x2=".85" y2=".94"><stop stop-color="#c3bcff"/><stop offset=".44" stop-color="#917afc"/><stop offset="1" stop-color="#5a42db"/></linearGradient>
+<linearGradient id="front" x1=".33" x2=".6" y2="1"><stop stop-color="#b4a5ff"/><stop offset=".66" stop-color="#8069fb"/><stop offset="1" stop-color="#684bf0"/></linearGradient>
+<linearGradient id="paper" x2=".1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#dedcff"/></linearGradient>
+<filter id="shadow" x="-50%" width="200%" y="-70%" height="250%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="small" x="-40%" width="180%" y="-40%" height="180%"><feDropShadow dx="1" dy="3" stdDeviation="3" flood-color="#3b28ae" flood-opacity=".22"/></filter>
+<path id="star" d="M0-8 C1-2 2-1 8 0 2 1 1 2 0 8 -1 2-2 1-8 0 -2-1-1-2 0-8" fill="currentColor"/>
+</defs>
+<ellipse cx="110" cy="108" rx="51" ry="6" fill="#7560e8" opacity=".23" filter="url(#shadow)"/>
+<g transform="rotate(-7 106 65)" filter="url(#small)">
+<path d="M53 38q0-8 8-8h29q5 0 8 5l4 5h44q9 0 9 9v45q0 10-10 10H64q-10 0-10-10Z" fill="url(#back)" stroke="#917afa"/>
+<rect x="74" y="22" width="67" height="71" rx="6" fill="#e4e2ff" transform="rotate(-7 105 63)"/>
+<g transform="rotate(14 106 64)" filter="url(#small)">
+<path d="M80 15h46l15 15v56q0 5-5 5H80q-6 0-6-6V21q0-6 6-6Z" fill="url(#paper)" stroke="#d7d6fc"/>
+<path d="M126 15v11q0 4 4 4h11" fill="#d5cfff"/>
+<path d="M85 30h23M85 38h42M85 46h34" stroke="#c4baff" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<path d="M53 60q-1-8 9-8h96q9 0 6 10l-8 34q-2 9-12 9H64q-9 0-10-9Z" fill="url(#front)" stroke="#cdc4ff" stroke-width="1.2"/>
+<path d="M108 91V67m-10 10 10-10 10 10" stroke="#6748d9" stroke-opacity=".3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 89V66M97 76l10-10 10 10" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<use href="#star" transform="translate(32 58) scale(.85)" color="#8976ff"/><use href="#star" transform="translate(172 23) scale(1.12)" color="#9983ff"/><use href="#star" transform="translate(182 79) scale(.7)" color="#b7adff"/>
+<circle cx="48" cy="21" r="2.6" fill="#c9c2ff"/><circle cx="39" cy="89" r="2" fill="#aa98fc"/><circle cx="193" cy="42" r="2" fill="#b5a5ff"/>
+</svg>
